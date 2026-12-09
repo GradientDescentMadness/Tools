@@ -22,4 +22,29 @@ An intelligent, semi-autonomous assistant that automates repetitive ATS job appl
 
 See the [Automatic Agentic JobApplicator README](./Automatic%20Agentic%20JobApplicator/README.md) for architecture, configuration, and execution instructions.
 
+---
+
+### 3. [Secured Personal Assistant](./Secured%20Personal%20Assistant/)
+A privacy-first, hotkey-driven AI writing assistant that works in **any Windows app** (Outlook, Gmail, Teams, Word, Notepad) and runs **100% locally** through [Ollama](https://ollama.com). Your text **never leaves your computer**: there's no cloud service, no API key, no account, and no per-use cost.
+
+- **`Ctrl + Alt + P`, Polisher:** Select rough notes and they're rewritten **in place** into a clear, polite, professional email body.
+- **`Ctrl + Alt + S`, Summarizer:** Select a long email thread to get an always-on-top pop-up TL;DR organized into **Action Items**, **Deadlines** and **Key Decisions / Red Flags**, with a one-click *Copy to Clipboard* button.
+- **Switchable local SLMs:** Pick a model to suit your taste by uncommenting one line in the script:
+
+  | Model | Size | Best for |
+  |-------|------|----------|
+  | `llama3.2:3b` *(default)* | ~2.0 GB | Well-rounded, natural-sounding writing |
+  | `phi4-mini` | ~2.5 GB | Formal, businesslike, thorough emails |
+  | `deepseek-r1:1.5b` | ~1.1 GB | A tiny model with a strong reasoning head (it thinks before answering) |
+
+- **Verifiably private:** The only network address in the script is `http://localhost:11434` (your own machine). Nothing is logged or saved to disk, and both features keep working with **Airplane mode** on.
+- **Runs quietly in the background** with `pythonw`, with optional auto-start at sign-in and simple PowerShell commands to stop it.
+- **[personal_assistant.py](./Secured%20Personal%20Assistant/personal_assistant.py):** A single ~120-line Python script using `keyboard`, `pyperclip`, `requests` and Tkinter.
+
+| Before (`Ctrl + Alt + P`) | After |
+|---|---|
+| ![Rough draft](./Secured%20Personal%20Assistant/Before.png) | ![Polished email](./Secured%20Personal%20Assistant/after.png) |
+
+See the [Secured Personal Assistant README](./Secured%20Personal%20Assistant/README.md) for a plain-English setup guide (installing Ollama and the models), how to switch models, background running, the privacy deep-dive and troubleshooting.
+
 

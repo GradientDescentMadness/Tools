@@ -1,0 +1,5 @@
+# API keys
+.env
+
+# Generated research briefs (may hold candidate details)
+reports/
